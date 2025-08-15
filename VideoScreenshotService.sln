@@ -1,0 +1,19 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version
+VisualStudioVersion = 17.0.31912.123
+MinimumVisualStudioVersion = 10.0.40219.1
+# Solution Configurations
+ProjectConfigurationPlatforms = {E7B3B9D6-5D5C-4B9D-8F4D-7D6D6D6D6D6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+ProjectConfigurationPlatforms = {E7B3B9D6-5D5C-4B9D-8F4D-7D6D6D6D6D6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+# Projects
+Project("{E7B3B9D6-5D5C-4B9D-8F4D-7D6D6D6D6D6D}") = "VideoScreenshotService", "src\main.cs", "{E7B3B9D6-5D5C-4B9D-8F4D-7D6D6D6D6D6D}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {E7B3B9D6-5D5C-4B9D-8F4D-7D6D6D6D6D6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {E7B3B9D6-5D5C-4B9D-8F4D-7D6D6D6D6D6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    EndGlobalSection
+EndGlobal
